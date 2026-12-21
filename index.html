@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Abundant Fortune Research Studio develops AI-assisted software and computational tools for biomedical research.">
+<title>Abundant Fortune Research Studio</title>
+<style>
+:root {
+  --bg: #f5f7fa;
+  --ink: #172638;
+  --muted: #65758a;
+  --blue: #245b86;
+  --line: #dce4ec;
+  --white: #ffffff;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.7;
+}
+header {
+  background: #142b40;
+  color: white;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.brand { font-size: 17px; font-weight: 700; }
+nav a {
+  color: #dce8f2;
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: 13px;
+}
+.hero {
+  background: linear-gradient(125deg,#142b40,#285c7b);
+  color: white;
+  padding: 100px 8% 90px;
+}
+.hero-inner { max-width: 1050px; margin: auto; }
+.eyebrow {
+  color: #9fd5df;
+  letter-spacing: 3px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+h1 { font-size: clamp(34px,6vw,58px); line-height: 1.15; max-width: 850px; }
+.hero p { color: #d8e5ed; max-width: 680px; font-size: 17px; }
+main { max-width: 1080px; margin: auto; padding: 65px 24px; }
+section { margin-bottom: 75px; }
+.section-label {
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+h2 { font-size: 30px; margin: 8px 0 15px; }
+.intro { color: var(--muted); max-width: 760px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(235px,1fr));
+  gap: 18px;
+  margin-top: 28px;
+}
+.card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 25px;
+}
+.number { color: #6c9bb4; font-size: 13px; letter-spacing: 1px; }
+.card h3 { font-size: 19px; margin: 12px 0 8px; }
+.card p { color: var(--muted); font-size: 14px; margin: 0; }
+.tag {
+  display: inline-block;
+  margin-top: 17px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: #eaf1f6;
+  color: #315c78;
+  font-size: 11px;
+}
+.panel {
+  background: #eaf0f5;
+  border-radius: 12px;
+  padding: 30px;
+}
+.panel p { color: #53667a; }
+footer {
+  background: #142b40;
+  color: #d8e5ed;
+  padding: 35px 8%;
+  font-size: 13px;
+}
+footer p { margin: 5px 0; }
+@media(max-width:600px) {
+  header { padding: 16px 5%; }
+  nav a { margin-left: 8px; }
+  .hero { padding: 70px 7%; }
+  main { padding: 45px 18px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">ABUNDANT FORTUNE RESEARCH</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#platforms">Platforms</a>
+    <a href="#technology">Technology</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">Biomedical Research · AI · Computational Science</div>
+    <h1>Abundant Fortune Research Studio</h1>
+    <p>
+      Independent Biomedical Research Software Studio
+    </p>
+    <p>
+      Exploring the intersection of artificial intelligence,
+      bioinformatics and computational biomedical research
+      through the development of practical research software.
+    </p>
+  </div>
+</div>
+
+<main>
+  <section id="about">
+    <div class="section-label">01 — ABOUT</div>
+    <h2>Research Driven by Technology</h2>
+    <p class="intro">
+      Abundant Fortune Research Studio is an independent
+      software development initiative focused on computational
+      tools for biomedical research. Our work explores how
+      artificial intelligence, data science and reproducible
+      computational workflows can support scientific discovery.
+    </p>
+  </section>
+
+  <section id="platforms">
+    <div class="section-label">02 — RESEARCH PLATFORMS</div>
+    <h2>Our Development Projects</h2>
+    <p class="intro">
+      A collection of software projects designed around
+      different stages of the biomedical research workflow.
+    </p>
+    <div class="grid">
+      <div class="card">
+        <div class="number">PROJECT 01</div>
+        <h3>BioAI Research Platform</h3>
+        <p>
+          An AI-assisted research execution environment
+          integrating computational workflows, task
+          management and specialized biomedical tools.
+        </p>
+        <span class="tag">Research Software</span>
+      </div>
+      <div class="card">
+        <div class="number">PROJECT 02</div>
+        <h3>Bioinformatics Research Radar</h3>
+        <p>
+          A research discovery and literature intelligence
+          project focused on emerging topics, public datasets
+          and evidence-based research exploration.
+        </p>
+        <span class="tag">Research Discovery</span>
+      </div>
+      <div class="card">
+        <div class="number">PROJECT 03</div>
+        <h3>PaperAudit</h3>
+        <p>
+          A manuscript assessment framework exploring
+          scientific reasoning, methodological review,
+          statistical evaluation and academic writing quality.
+        </p>
+        <span class="tag">Scientific Review</span>
+      </div>
+      <div class="card">
+        <div class="number">PROJECT 04</div>
+        <h3>BioFigure Studio</h3>
+        <p>
+          A scientific figure design and quality assessment
+          project emphasizing visual clarity, scientific
+          consistency and publication standards.
+        </p>
+        <span class="tag">Scientific Visualization</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="technology">
+    <div class="section-label">03 — TECHNOLOGY</div>
+    <h2>Computational Research Focus</h2>
+    <div class="panel">
+      <p>
+        Our development interests include bioinformatics,
+        public omics data analysis, AI-assisted scientific
+        workflows, reproducible computing, computational
+        biology and scientific visualization.
+      </p>
+      <p>
+        We aim to build practical tools that improve the
+        organization, reproducibility and efficiency of
+        biomedical research.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-label">04 — PRINCIPLES</div>
+    <h2>Our Approach</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Scientific Rigor</h3>
+        <p>Prioritizing evidence, methodological transparency and reproducibility.</p>
+      </div>
+      <div class="card">
+        <h3>Practical Innovation</h3>
+        <p>Developing tools around real computational research needs.</p>
+      </div>
+      <div class="card">
+        <h3>Responsible AI</h3>
+        <p>Using AI as a research support technology with appropriate human oversight.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><strong>Abundant Fortune Research Studio</strong></p>
+  <p>Independent Biomedical Research Software Development</p>
+  <p>© 2026 Abundant Fortune Research Studio. Project information is provided for informational purposes.</p>
+  <p>This is an independent development project and does not represent a claim of corporate incorporation.</p>
+</footer>
+
+</body>
+</html>
